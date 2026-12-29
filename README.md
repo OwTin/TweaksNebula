@@ -1,13 +1,19 @@
 # TweaksNebula
 
-> **Optimización y ajustes de Windows en un panel nativo escrito en Rust.**
+**TweaksNebula** es una herramienta de optimización para Windows diseñada en **Rust** para mantener el programa lo más ligero posible y reducir al mínimo el consumo de recursos.
 
-**TweaksNebula** empaqueta tu panel de optimización en una aplicación nativa y ligera con **Rust** (`tao` + `wry` sobre **WebView2**), sin abrir ventanas de consola ni pestañas del navegador.
+## ¿Qué hace el programa?
+Ajusta la configuración del sistema y el registro de Windows para mejorar el rendimiento general del PC:
 
-## Características
-- **Aplicación nativa en Rust** con ventana propia e icono cósmico HD incrustado.
-- **Panel visual completo** con optimizaciones de rendimiento, energía, HAGS/Game Mode, telemetría, latencia, mouse y saturación de color.
-- **Instalador Setup en español** (`TweaksNebula-Setup.exe`) con acceso directo en el Escritorio y menú Inicio.
+- **Energía y CPU:** activa planes de alto rendimiento para evitar caídas de frecuencia.
+- **Juegos y GPU (HAGS / Game Mode):** prioriza el uso de gráficos y desactiva funciones pesadas como Game DVR.
+- **Latencia y respuesta:** ajusta la prioridad de procesos en primer plano y desactiva el estrangulamiento energético (*Power Throttling*).
+- **Privacidad y segundo plano:** reduce telemetría innecesaria, aplicaciones en segundo plano y efectos de transparencia.
+- **Periféricos y pantalla:** optimiza la aceleración del mouse, teclas especiales y permite ajustar la saturación de color.
+- **Aplicación ligera en Rust:** evita programas pesados y permite usar todas las optimizaciones desde un solo panel nativo.
+
+## Instalación
+Descarga y ejecuta `TweaksNebula-Setup.exe` (incluye acceso directo en el Escritorio y en el menú Inicio).
 
 ## ¿Quién soy?
 Soy un desarrollador de programas un poco nuevo en este mundo, pero me defiendo bien y **con poco hago mucho** — creando herramientas rápidas, ligeras y con identidad propia.
@@ -16,4 +22,3 @@ Soy un desarrollador de programas un poco nuevo en este mundo, pero me defiendo 
 ```powershell
 cargo build --release
 ```
-El binario optimizado se genera en `target\release\tweaks-nebula.exe`.
