@@ -1,0 +1,19 @@
+[package]
+name = "tweaks-nebula"
+version = "1.0.0"
+edition = "2021"
+description = "TweaksNebula — Panel nativo en Rust para optimización y ajustes de Windows"
+
+[dependencies]
+tao = "0.37"
+wry = "0.57"
+
+[target.'cfg(windows)'.build-dependencies]
+winres = "0.1"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
